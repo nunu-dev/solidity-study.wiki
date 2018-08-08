@@ -4,11 +4,11 @@
 
 ## Contents
 
-- [Chapter 1](#Chapter1) : Solidity와 스마트컨트랙트 기본 Part1.
+- [Chapter 1](#chapter1) : Solidity와 스마트컨트랙트 기본 Part1.
     - [Contract](#contract)
-- [Chapter 2](#Chapter2) : Solidity의 스마트컨트랙트 기본 Part2.
+- [Chapter 2](#chapter2) : Solidity의 스마트컨트랙트 기본 Part2.
 
-## <a name="Chapter1">Chapter 1</a>
+## Chapter1
 
 ### Contract
 
@@ -296,7 +296,7 @@ function generateZombie(id, name, dna) {
 }
 ```
 
-## <a name="Chapter2">Chapter 2</a>
+## Chapter2
 
 ### 매핑과 주소
 
