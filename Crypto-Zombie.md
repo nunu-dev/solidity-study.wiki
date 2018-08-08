@@ -3,22 +3,39 @@
 솔리디티를 게임으로 학습할 수 있는 서비스. 크립토 키티를 본뜬 크립토 좀비를 만들면서 솔리디티의 문법과 구조, 사용법에 대해 익힐 수 있다.
 
 ## Contents
- 
-- [Chapter1](#chapter1) : Solidity와 스마트컨트랙트 기본 Part1.
-  * [Contract](#contract)
-  * [상태 변수와 정수](#---------)
-  * [수학 연산](#-----)
-  * [구조체](#---)
-  * [배열](#--)
-  * [함수 선언](#-----)
-  * [구조체와 배열 활용](#----------)
-  * [Private/Public 함수](#private-public---)
-  * [함수 더 알아보기](#---------)
-  * [Keccak256과 형 변환](#keccak256------)
-  * [이벤트](#---)
-  * [web3 예제](#web3---)
-
-
+  - [Chapter1](#chapter1)
+    - [Contract](#contract)
+    - [상태 변수와 정수](#%EC%83%81%ED%83%9C-%EB%B3%80%EC%88%98%EC%99%80-%EC%A0%95%EC%88%98)
+      - [부호 없는 정수(uint)](#%EB%B6%80%ED%98%B8-%EC%97%86%EB%8A%94-%EC%A0%95%EC%88%98uint)
+    - [수학 연산](#%EC%88%98%ED%95%99-%EC%97%B0%EC%82%B0)
+    - [구조체](#%EA%B5%AC%EC%A1%B0%EC%B2%B4)
+    - [배열](#%EB%B0%B0%EC%97%B4)
+      - [Public 배열](#public-%EB%B0%B0%EC%97%B4)
+    - [함수 선언](#%ED%95%A8%EC%88%98-%EC%84%A0%EC%96%B8)
+    - [구조체와 배열 활용](#%EA%B5%AC%EC%A1%B0%EC%B2%B4%EC%99%80-%EB%B0%B0%EC%97%B4-%ED%99%9C%EC%9A%A9)
+    - [Private/Public 함수](#privatepublic-%ED%95%A8%EC%88%98)
+    - [함수 더 알아보기](#%ED%95%A8%EC%88%98-%EB%8D%94-%EC%95%8C%EC%95%84%EB%B3%B4%EA%B8%B0)
+      - [반환값](#%EB%B0%98%ED%99%98%EA%B0%92)
+      - [함수 제어자](#%ED%95%A8%EC%88%98-%EC%A0%9C%EC%96%B4%EC%9E%90)
+    - [Keccak256과 형 변환](#keccak256%EA%B3%BC-%ED%98%95-%EB%B3%80%ED%99%98)
+      - [형 변환](#%ED%98%95-%EB%B3%80%ED%99%98)
+    - [이벤트](#%EC%9D%B4%EB%B2%A4%ED%8A%B8)
+    - [web3 예제](#web3-%EC%98%88%EC%A0%9C)
+  - [Chapter2](#chapter2)
+    - [매핑과 주소](#%EB%A7%A4%ED%95%91%EA%B3%BC-%EC%A3%BC%EC%86%8C)
+      - [주소](#%EC%A3%BC%EC%86%8C)
+      - [매핑(Mapping)](#%EB%A7%A4%ED%95%91mapping)
+    - [Msg.sender](#msgsender)
+    - [Require](#require)
+    - [상속](#%EC%83%81%EC%86%8D)
+    - [import](#import)
+    - [Storage vs Memory](#storage-vs-memory)
+    - [함수 접근 제어자 더 알아보기](#%ED%95%A8%EC%88%98-%EC%A0%91%EA%B7%BC-%EC%A0%9C%EC%96%B4%EC%9E%90-%EB%8D%94-%EC%95%8C%EC%95%84%EB%B3%B4%EA%B8%B0)
+      - [internal과 external](#internal%EA%B3%BC-external)
+    - [다른 컨트랙트와 상호작용하기](#%EB%8B%A4%EB%A5%B8-%EC%BB%A8%ED%8A%B8%EB%9E%99%ED%8A%B8%EC%99%80-%EC%83%81%ED%98%B8%EC%9E%91%EC%9A%A9%ED%95%98%EA%B8%B0)
+    - [인터페이스 활용하기](#%EC%9D%B8%ED%84%B0%ED%8E%98%EC%9D%B4%EC%8A%A4-%ED%99%9C%EC%9A%A9%ED%95%98%EA%B8%B0)
+    - [다수의 반환값 처리하기](#%EB%8B%A4%EC%88%98%EC%9D%98-%EB%B0%98%ED%99%98%EA%B0%92-%EC%B2%98%EB%A6%AC%ED%95%98%EA%B8%B0)
+    - [if 문](#if-%EB%AC%B8)
 - [Chapter 2](#chapter2) : Solidity의 스마트컨트랙트 기본 Part2.
 
 ## Chapter1
