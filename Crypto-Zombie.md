@@ -591,7 +591,7 @@ function eatBLT(string sandwich) public {
 }
 ```
 
-## Chapter3: 솔리디티와 스마트컨트랙트 고급
+## Chapter3: 솔리디티와 스마트컨트랙트 고급 Part1
 
 ### 컨트랙트의 불변성
 
@@ -842,3 +842,41 @@ function getEvens() pure external returns(uint[]) {
 }
 
 ```
+
+## Chapter4: 솔리디티와 스마트컨트랙트 고급 Part2
+
+### payable
+
+- payable 제어자는 이더를 받을수 있는 특별한 함수 유형이다.
+- 일반적인 웹서버에서 API 함수를 실행할 때, 함수 호출을 통해서 US 달러 등을 보낼수 없다. 그러나 이더리움에서는 돈(이더), 데이터(transaction payload), 그리고 컨트랙트 코드 자체 모두 이더리움 위에서 존재하기 떄문에 함수를 실행하는 동시에 돈을 지불하는 것이 가능하다.
+- 아래의 예시를 보자
+
+```sol
+contract OnlineStore {
+  function buySomething() external payable {
+    // 함수 실행에 0.001이더가 보내졌는지 확실히 하기 위해 확인:
+    require(msg.value == 0.001 ether);
+    // 보내졌다면, 함수를 호출한 자에게 디지털 아이템을 전달하기 위한 내용 구성:
+    transferThing(msg.sender);
+  }
+}
+```
+- 여기서 msg.value는 컨트랙트로 얼마나 많은 이더가 보내졌는지 확인하는 방법이고, ether는 기본적으로 포함된 단위이다.
+- 트랜잭션을 봉투로 생각하고, 함수 호출에 전달하는 매개 변수를 편재의 내용이라고 생각한다면, value는 봉투 안에 현금을 넣는것과 같다.
+- 참고: 만약 함수가 payable로 표시되지 않았는데 이더를 보내려고한다면, 함수에서 트랜잭션이 거부당한다.
+
+### 출금
+
+- 컨트랙트에 이더를 보내면 해당 컨트랙트의 이더리움 계좌에 이더가 저장되고 거기에 갇히게 된다. 따라서 이를 인출하는 함수를 만들어야한다.
+
+```sol
+contract GetPaid is Ownable {
+  function withdraw() external onlyOwner {
+    owner.transfer(this.balance);
+  }
+}
+```
+
+- 우리가 ownable 컨트랙트를 import 했다고 가정하고 owner와 onlyOwner를 사용하고 있다는것을 고려하자.
+- transfer 함수를 사용해서 이더를 특정 주소로 전달할 수 있다. 그리고 this.balance는 컨트랙트에 저장되어있는 전체 잔액을 반환한다.
+- 예를 들면 100명의 사용자가 해당 컨트랙트에 1이더씩 지불했다면 this.balance는 100이더가 된다.
