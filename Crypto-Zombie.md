@@ -6,6 +6,21 @@
 
 - [Chapter 1](#chapter1) : Solidity와 스마트컨트랙트 기본 Part1.
     - [Contract](#contract)
+    - [상태 변수 & 정수](#%EC%83%81%ED%83%9C%20%EB%B3%80%EC%88%98%20%26%20%EC%A0%95%EC%88%98)
+    - [부호 없는 정수(uint)](#%EB%B6%80%ED%98%B8%20%EC%97%86%EB%8A%94%20%EC%A0%95%EC%88%98(uint))
+    - [수학 연산](#%EC%88%98%ED%95%99%20%EC%97%B0%EC%82%B0)
+    - [구조체](#%EA%B5%AC%EC%A1%B0%EC%B2%B4)
+    - [배열](#%EB%B0%B0%EC%97%B4)
+    - [함수 선언](#%ED%95%A8%EC%88%98%20%EC%84%A0%EC%96%B8)
+    - [구조체와 배열 활용](#%EA%B5%AC%EC%A1%B0%EC%B2%B4%EC%99%80%20%EB%B0%B0%EC%97%B4%20%ED%99%9C%EC%9A%A9)
+    - [Private/Public 함수](#Private%2FPublic%20%ED%95%A8%EC%88%98)
+    - [함수 더 알아보기](#%ED%95%A8%EC%88%98%20%EB%8D%94%20%EC%95%8C%EC%95%84%EB%B3%B4%EA%B8%B0)
+    - [함수 제어자](#)
+    - [Keccak256과 형 변환](#)
+    - [이벤트](#)
+    - [web3 예제](#)
+
+
 - [Chapter 2](#chapter2) : Solidity의 스마트컨트랙트 기본 Part2.
 
 ## Chapter1
@@ -39,7 +54,7 @@ contract Example {
 }
 ```
 
-#### 부호 없는 정수 : uint
+#### 부호 없는 정수(uint)
 
 - uint 자료형은 부호 없는 정수로, 값이 음수가 아니어야한다는 의미이다.
 - 부호가 있는 정수를 위한 int 자료형도 있다.
