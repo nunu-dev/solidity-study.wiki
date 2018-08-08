@@ -9,6 +9,8 @@ Welcome to the solidity-study wiki!
 - 모듈은 doctoc을 사용한다.
 - 변환 파일 확장자는 md를 기준으로 한다.
 
+(!https://github.com/thlorenz/doctoc)
+
 ```bash
 npm install -g doctoc
 
