@@ -4,9 +4,9 @@
 
 ## Contents
 
-- [체크리스트](#Chapter1)
+- [Chapter1](#Chapter1)
 
-## <a name="Chapter1">Chapter1</a>
+## Chapter1
 
 ### Contract
 
