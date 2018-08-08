@@ -36,7 +36,6 @@
     - [인터페이스 활용하기](#%EC%9D%B8%ED%84%B0%ED%8E%98%EC%9D%B4%EC%8A%A4-%ED%99%9C%EC%9A%A9%ED%95%98%EA%B8%B0)
     - [다수의 반환값 처리하기](#%EB%8B%A4%EC%88%98%EC%9D%98-%EB%B0%98%ED%99%98%EA%B0%92-%EC%B2%98%EB%A6%AC%ED%95%98%EA%B8%B0)
     - [if 문](#if-%EB%AC%B8)
-- [Chapter 2](#chapter2) : Solidity의 스마트컨트랙트 기본 Part2.
 
 ## Chapter1
 
