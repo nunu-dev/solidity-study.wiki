@@ -4,9 +4,9 @@
 
 ## Contents
 
-- [Chapter1](#Chapter1) : Solidity와 스마트컨트랙트 기본
+- [Chapter 1](#Chapter1) : Solidity와 스마트컨트랙트 기본
 
-## <a name="Chapter1">Chapter1</a>
+## <a name="Chapter1">Chapter 1</a>
 
 ### Contract
 
