@@ -2,7 +2,7 @@ Welcome to the solidity-study wiki!
 
 ## 목차
 
-[Crypto Zombie](https://github.com/nunu-dev/solidity-study/wiki/Crypto-Zombie)
+- [Crypto Zombie](https://github.com/nunu-dev/solidity-study/wiki/Crypto-Zombie)
 
 ## Tip
 
