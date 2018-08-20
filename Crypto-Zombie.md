@@ -486,7 +486,7 @@ contract SandwichFactory {
 
 - public과 private 이외에도 솔리디티에는 internal과 external이라는 함수 접근 제어자가 있다.
 - internal은 기본적으로 private와 같지만, 함수가 정의된 컨트랙트를 상속하는 컨트랙트에도 접근이 가능하다.
-- external은 기볹거으로 public과 같지만, 함수가 컨트랙트 바깥에만 호출될 수 있고, 컨트랙트 내의 다른 함수에 의해 호출될 수 없다.
+- external은 기본적으로 public과 같지만, 함수가 컨트랙트 바깥에만 호출될 수 있고, 컨트랙트 내의 다른 함수에 의해 호출될 수 없다.
 - internal과 external 함수를 선언하는건 private와 public 함수를 선언하는 구문과 동일하다.
 
 ```sol
